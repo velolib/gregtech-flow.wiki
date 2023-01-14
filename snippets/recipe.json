@@ -1,0 +1,18 @@
+{
+"Recipe": {
+    "scope": "yaml",
+    "prefix": "m:",
+    "description": "Default recipe",
+    "body": [
+      "- m: ${1:machine name}",
+      "\ttier: ${2|LV,MV,HV,EV,IV,LUV,ZPM,UV,UHV,UEV,UIV,UMV,UXV|}",
+      "\tI:",
+      "\t\t${3:input}",
+      "\tO:",
+      "\t\t${4:output}",
+      "\teut: ${5:eut}",
+      "\tdur: ${6:dur}",
+      ""
+    ]
+  }
+}

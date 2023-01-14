@@ -1,0 +1,22 @@
+{
+"Project header": {
+    "isFileTemplate": true, 
+    "scope": "yaml",
+    "prefix": "!header",
+    "body": [
+      "---",
+      "title: ${1:title}",
+      "creator: ${2:creator}",
+      "description: ${3:description}",
+      "metadata:",
+      "\tpower output: ${4|None,Partial,Sufficient,Significant|}",
+      "\toutput state: ${5|Hot,Dust,Fluid,Energy,Item,Misc|}",
+      "\toutput handling: ${6|None,Partial,Full|}",
+      "\trecycling: ${7|None,Partial,Full|}",
+      "---",
+      "",
+      ""
+    ],
+    "description": "Project header"
+  }
+}
